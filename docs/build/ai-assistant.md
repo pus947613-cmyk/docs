@@ -8,8 +8,9 @@ build workflows. **Check out
 [this video](https://www.youtube.com/watch?v=3L_cGl9tWRc&ab_channel=OpenFn.org)
 for an introduction on how it works.**
 
-You can use it to draft, proofread and debug job code, diagnose errors, and
-understand the capabilities of the platform.
+You can use it to draft, proofread and debug job code, diagnose errors, edit
+your workflow's steps and triggers, and understand the capabilities of the
+platform.
 
 :::info Build AI-Driven Workflows on OpenFn
 
@@ -46,8 +47,9 @@ in the context of the platform.
 All chat sessions are shared between all users of the project. You can start a
 new chat session at any time, or open an old one.
 
-You can configure whether your workflow code, run logs and input/output data are
-sent to the model. Sharing this context allows the Assistant to give a more
+The Assistant always has access to your workflow code, so it can read and edit
+it. You can separately choose whether it also sees the current run's logs and
+input/output data. Sharing this context allows the Assistant to give a more
 contextually relevant answer, but consider carefully whether the data is
 confidential or sensitive before sending it.
 
